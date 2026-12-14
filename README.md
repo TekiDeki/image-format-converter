@@ -4,7 +4,7 @@ Convert images between PNG, JPEG and WebP - images never leave your device.
 
 Or visit the live version: https://tekideki.github.io/image-format-converter/
 
-Source: https://github.com/TekiDeki/Image-Format-Converter
+Source: https://github.com/TekiDeki/image-format-converter
 
 ## Features
 
